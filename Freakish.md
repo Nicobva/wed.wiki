@@ -1,4 +1,4 @@
-## Playnow ➡ http://bit.ly/2yusf0N
+## Playnow ➡  
 
 
 * Genre : Sci-Fi & Fantasy
