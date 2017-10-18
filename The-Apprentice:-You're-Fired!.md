@@ -1,0 +1,5 @@
+## Playnow ➡ http://bit.ly/2yy0iY2
+
+* Overview : The Apprentice: You're Fired!, sometimes named You're Fired!, The Apprentice: You're Hired! or You're Hired!, is a British television show made by the BBC and filmed at Riverside Studios as a spin-off from the reality TV hit The Apprentice. It was hosted by Adrian Chiles from 2006 to 2009, and Dara Ó Briain took over as host in 2010 after Chiles' move to ITV. The programme airs in a 30 minute slot after each episode of The Apprentice finishes. It was originally shown on BBC Three, but moved to BBC Two in 2007. Its format is similar to that of Big Brother's Little Brother and Strictly Come Dancing: It Takes Two. The final episode of each series is renamed "The Apprentice: You're Hired!" and involves interviews with the winner, the runner-up and Lord Sugar himself, and a reunion with all of the former candidates.
+
+Happy enjoy to Watch...
