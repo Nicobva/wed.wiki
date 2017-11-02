@@ -1,4 +1,4 @@
-## Playnow ➡ http://bit.ly/2h8MhcN
+## Playnow ➡
 
 * 2017-03-01
 * Genre : Drama
